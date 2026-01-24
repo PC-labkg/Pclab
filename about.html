@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас - PC L.A.B</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-content {
+            background: rgba(40,40,40,0.8);
+            padding: 40px;
+            border-radius: 15px;
+            margin: 30px 0;
+            border: 1px solid #444;
+        }
+        .values { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin: 40px 0; }
+        .value-item { background: rgba(50,50,50,0.7); padding: 20px; border-radius: 10px; }
+        @media (max-width: 768px) { .values { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">PC <span>L.A.B</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <h1 class="main-title">О компании PC L.A.B</h1>
+        
+        <div class="about-content">
+            <h2>Мы создаем игровые компьютеры с 2021 года</h2>
+            <p>Более 500 довольных клиентов по всему Кыргызстану.</p>
+            
+            <div class="values">
+                <div class="value-item">
+                    <h3>⚡ Производительность</h3>
+                    <p>Максимальный FPS в играх</p>
+                </div>
+                <div class="value-item">
+                    <h3>🛡️ Гарантия 12 месяцев</h3>
+                    <p>На всю технику</p>
+                </div>
+                <div class="value-item">
+                    <h3>💎 Индивидуальный подход</h3>
+                    <p>Сборка под ваш бюджет</p>
+                </div>
+                <div class="value-item">
+                    <h3>🤝 Поддержка 24/7</h3>
+                    <p>Всегда на связи</p>
+                </div>
+            </div>
+            
+            <a href="contacts.html"><button>Связаться с нами</button></a>
+        </div>
+    </div>
+</body>
+</html>
